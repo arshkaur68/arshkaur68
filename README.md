@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="./arshdeep-butterfly.gif" width="720" alt="Arshdeep Kaur animated butterfly" />
 
@@ -32,12 +32,15 @@ Hey! I'm **Arshdeep Kaur**, a Computer Science student who enjoys exploring new 
 ## 🚀 My Projects
 
 ### 01. PrepWise – Academic Planner
+
 An academic planner designed to manage study sessions, assignments, exams, attendance and productivity.
 
 ### 02. Notes App
+
 A React-based notes application with user authentication and personal note management using Supabase.
 
 ### 03. Student Authentication App
+
 A student application featuring authentication and student record management.
 
 ---
