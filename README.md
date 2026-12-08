@@ -1,7 +1,5 @@
 
 <div align="center">
-  <img src="./arshdeep-butterfly.gif" width="750" alt="Arshdeep Kaur animated butterfly introduction"/>
-</div>
 
 # ARSHDEEP KAUR 🦋
 
