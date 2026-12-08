@@ -1,7 +1,6 @@
+ <div align="center">
 
-<div align="center">
-
-# ARSHDEEP KAUR 🦋
+<img src="./arshdeep-butterfly.gif" width="720" alt="Arshdeep Kaur animated butterfly" />
 
 ### `Computer Science Student | Aspiring Developer`
 
