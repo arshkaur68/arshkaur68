@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ARSHDEEP 🦋
+# ARSHDEEP KAUR 🦋
 
 ### `Computer Science Student | Aspiring Developer`
 
