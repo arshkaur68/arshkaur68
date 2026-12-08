@@ -58,9 +58,7 @@ A student application featuring authentication and student record management.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=arshkaur68&show_icons=true&theme=midnight-purple&hide_border=true" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arshkaur68&layout=compact&theme=midnight-purple&hide_border=true" />
+![GitHub Streak](https://streak-stats.demolab.com?user=arshkaur68&theme=midnight-purple&hide_border=true)
 
 </div>
 
